@@ -3,7 +3,7 @@
    Modifiez le numéro ci-dessous au format international sans +.
    Exemple Sénégal : 221771234567
    ========================================================== */
-const WHATSAPP_NUMBER = "221777777777";
+const WHATSAPP_NUMBER = "221761263018";
 const BUSINESS_NAME = "ÉLÉGANCE BEAUTY STUDIO";
 
 const whatsappUrl = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -126,7 +126,7 @@ contactForm?.addEventListener("submit", (event) => {
     [name, name.value.trim().length >= 2, "Veuillez saisir votre nom (2 caractères minimum)."],
     [phone, /^[+\d\s().-]{8,}$/.test(phone.value.trim()), "Veuillez saisir un numéro de téléphone valide."],
     [subject, subject.value.trim() !== "", "Veuillez choisir le sujet de votre demande."],
-    [message, message.value.trim().length >= 10, "Votre message doit contenir au moins 10 caractères."]
+    [message, true, ""]
   ];
 
   checks.forEach(([field, valid, errorMessage]) => {
